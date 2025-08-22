@@ -1,0 +1,149 @@
+.truly__wrapper .trulymash1 {
+    width: 60%;
+    transform: translateX(-110px);
+
+}
+
+.truly__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+}
+
+.truly__content2 {
+    display: none;
+}
+
+.truly__content h6 {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 8px;
+}
+
+.truly__content img {
+    margin-top: 50px;
+    margin-bottom: 40px;
+    width: 100%;
+
+}
+
+.truly__content h2 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.truly__content p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: #8f8f8f;
+    margin-top: 16px;
+    margin-bottom: 40px;
+}
+
+.truly__content span {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    border-bottom: 1px solid var(--af-black);
+}
+
+.truly__content {
+    transform: translateX(-100px);
+}
+
+.truly__content2 h6 {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 8px;
+}
+
+.truly__content2 h2 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.truly__content2 p {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: #8f8f8f;
+    margin-top: 16px;
+    margin-bottom: 40px;
+}
+
+.truly__content2 span {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    border-bottom: 1px solid var(--af-black);
+}
+
+
+@media(max-width:736px) {
+    .truly__content2 {
+        display: block;
+        margin-top: 40px;
+    }
+
+    .truly__content h6 {
+        display: none;
+    }
+
+    .truly__content h2 {
+        display: none;
+    }
+
+    .truly__content p {
+        display: none;
+    }
+
+    .truly__content span {
+        display: none;
+    }
+}
+
+@media(max-width:550px) {
+    .truly__content img {
+
+        width: 100px;
+        transform: translateX(20px);
+
+    }
+
+    .truly__wrapper .trulymash1 {
+        width: 150px;
+        transform: translateX(-20px);
+    }
+
+
+}

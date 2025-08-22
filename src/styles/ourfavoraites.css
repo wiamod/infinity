@@ -1,0 +1,142 @@
+.Best_sellers {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+
+    margin-bottom: 16px;
+}
+
+.ourfavoraites__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 44px;
+}
+.tavar_noomlari{
+    margin-bottom: 8px;
+}
+.yulduz_bln_baholash{
+    margin-bottom: 8px;
+}
+
+.best_sellers {
+    margin-top: 120px;
+    margin-bottom: 312px;
+}
+
+.narxcha_dollir {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-dark-grey);
+}
+
+.tavar_noomlari {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+
+.Lorem_ipsum {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: #8f8f8f;
+    max-width: 450px;
+    width: 100%;
+    margin-bottom: 40px;
+
+}
+
+.shop_best_Seller {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    border-bottom: 2px solid black;
+
+}
+
+.ourfavoraites {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 16px;
+}
+
+.tekinga_harid_qilish {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+}
+.card_nazoratchisi{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.narxcha_dollir {
+    padding-right: 280px;
+}
+
+.tavar_noomlari {
+    padding-right: 210px;
+}
+.yulduz_bln_baholash{
+    padding-right: 235px;
+}
+.card1{
+    display: none;
+}
+@media(max-width:1407px){
+    .ourfavoraites__wrapper{
+        display: block;
+    }
+    .best_sellers{
+        margin-bottom: 70px;
+    }
+   
+}
+@media(max-width:1024px){
+    .card_nazoratchisi{
+        flex-direction: column;
+    }
+    .tekinga_harid_qilish{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+@media(max-width:752px){
+    .tekinga_harid_qilish{
+        flex-direction: column;
+        margin: 0;
+
+    }
+
+}

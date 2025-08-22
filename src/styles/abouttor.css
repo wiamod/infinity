@@ -1,0 +1,51 @@
+.aboutor_h1 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 168%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.abouttor_p {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 187%;
+    color: #767676;
+}
+.abouttor__wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 68px;
+    padding-bottom: 120px;
+}
+.aboutjiyanim{
+    margin-top: 72px;
+}
+@media(max-width:1075px){
+    .abouttor__wrapper{
+        flex-direction: column;
+    }
+}
+@media(max-width:450px){
+    .aboutor_h1{
+        font-size: 13px;
+    }
+    .abouttor_p{
+        font-size: 13px;
+    }
+}
+@media(max-width:380px){
+    .aboutjiyanim{
+        margin-top: 10px;
+    }
+    .aboutor_h1{
+        font-size: 10px;
+
+    }
+    .abouttor_p{
+        font-size: 10px;
+    }
+}

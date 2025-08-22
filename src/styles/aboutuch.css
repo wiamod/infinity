@@ -1,0 +1,52 @@
+.aboutuch_imgbek {
+    max-width: 1540px;
+    width: 100%;
+    
+}
+
+.Aboutuch_h1 {
+    font-family: "Work Sans", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 168%;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-black);
+    margin-top: 120px;
+    margin-bottom: 14px;
+}
+
+.aboutuch_h2 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    text-align: center;
+    color: var(--af-black);
+  
+}
+
+.aboutuch__Span {
+    font-style: italic;
+    color: #8f8f8f;
+}
+.aboutuch_ustunjon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.aboutuch_p{
+    margin-bottom: 30px;
+}
+
+.aboutuch_h3 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    text-align: center;
+    color: var(--af-black);
+    margin-bottom: 120px;
+}

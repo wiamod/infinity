@@ -1,0 +1,292 @@
+.header {
+    padding: 16px 0;
+    position: absolute;
+    left: 0;
+    right: 0;
+}
+
+.Cart {
+    position: fixed;
+    width: 500px;
+    height: 100%;
+    background-color: rgb(255, 255, 255);
+    padding: 24px;
+    right: 0;
+    transform: translateX(2000px);
+    transition: 500ms;
+}
+
+.show_cart {
+    transform: translateX(0);
+    transition: 500ms;
+}
+
+.closecart {
+    transform: translateX(0);
+    transition: 500ms;
+}
+
+.cart_btn button {
+    background-color: transparent;
+    border: none;
+    width: 44px;
+    height: 44px;
+    margin-top: 70px;
+    gap: 10px;
+}
+
+.close_cart {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.cart__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 60;
+}
+
+.cart__grid {
+    margin-top: 25px;
+}
+
+.cart__wrapper1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 150px;
+    left: 0;
+    right: 0;
+}
+
+.cart_card {
+    display: grid;
+    grid-template-columns: 120px 1fr 50px;
+    gap: 16px;
+}
+
+.main_header {
+    padding: 16px 0;
+}
+
+.header_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__list {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    gap: 40px;
+    list-style: none;
+}
+
+.header_btn {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+header a {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-white);
+    text-decoration: none;
+}
+
+.main_header a {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.burger {
+    display: none;
+    cursor: pointer;
+}
+
+.stop_scrolling {
+    overflow: hidden;
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0);
+    border: 2px solid white;
+    transition: 600ms;
+    transform: translateX(-2000px);
+
+}
+
+.show_modal {
+    transition: 500ms;
+    transform: translateX(0);
+}
+
+.modal a {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 140%;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-white);
+    text-decoration: none;
+}
+
+.close_btn {
+    background-color: transparent;
+    border: none;
+    color: white;
+    font-size: 40px;
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    cursor: pointer;
+
+}
+
+.modal {
+    z-index: 30;
+}
+
+#close_bek {
+    color: 1px solid var(--af-black);
+}
+
+.header_cart_1 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 167%;
+    text-align: right;
+    color: var(--af-black);
+}
+
+.faqat_dollor25 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 167%;
+    text-align: right;
+    color: var(--af-black);
+}
+
+.iplosbe {
+    font-family: "Oswald", sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.iplosbek {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 167%;
+    color: var(--af-black);
+}
+
+.nima_pul_h5 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 167%;
+    text-align: right;
+    color: var(--af-black);
+}
+
+.uzbek__My_Cart {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.UZB_subtotal {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 168%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-black);
+}
+.Cart{
+    z-index: 30;
+}
+.qoy_uka{
+    display: none;
+}
+
+@media(max-width:900px) {
+    .header__list {
+        display: none;
+    }
+
+    .burger {
+        display: block;
+    }
+
+    .header_btn img:nth-last-of-type(3) {
+        display: none;
+    }
+
+}
+@media(max-width:768px){
+    .headerbir_lupa {
+        display: none;
+    }
+
+}
+
+@media (max-width:515px) {
+    .headerbir_account {
+        display: none;
+    }
+    .cart__wrapper1{
+        padding: 20px;
+    }
+    .Cart{
+        max-width: 500px;
+        width: 100%;
+    }
+}
+@media(max-width:350px){
+    .headerbir_logo_1{
+        width: 170px;
+    }
+    .nima_pul_h5{
+        font-size: 10px;
+    }
+    .iplosbe{
+        font-size: 10px;
+    }
+    .iplosbek{
+        font-size: 10px;
+    }
+}

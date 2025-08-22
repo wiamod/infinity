@@ -1,0 +1,115 @@
+.slesh_teglar {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 140%;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-grey);
+    margin-bottom: 40px;
+}
+
+.slesh_teglar .plates {
+    color: black;
+    border-bottom: 2px solid rgba(208, 122, 51, 0.653);
+}
+
+.plp_h1 {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+
+.free_shippingcha {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 167%;
+    text-align: center;
+    color: var(--af-black);
+    width: 90px;
+    height: 28px;
+    position: absolute;
+    margin-bottom: 560px;
+
+}
+
+.card3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.cardslar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+
+.card3 {
+    margin-bottom: 16px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.plpuchun_wrapper {
+    padding-bottom: 80px;
+}
+
+.plpuchun_spanbekuka {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+
+}
+
+.plpuchun_h4 {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+@media(max-width:1400px) {
+    .cardslar {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width:1000px) {
+    .cardslar {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        
+    }
+    .cardslar{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+}
+
+@media(max-width:500px) {
+    .plp_img_tosh {
+        width: 200px;
+    }
+    .free_shippingcha{
+        margin-bottom: 260px;
+    }
+}

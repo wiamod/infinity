@@ -1,0 +1,67 @@
+.dumblle_uz_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top:80px ;
+    padding-bottom:80px ;
+    gap: 120px;
+}
+.dumbllehaqida{
+    background-color: black;
+}
+.Hers{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 167%;
+color: var(--af-white);
+}
+.texture{
+    font-family: var(--font4);
+font-weight: 700;
+font-size: 16px;
+line-height: 167%;
+color: var(--af-white);
+margin-top: 25px;
+}
+.Lorem_ipsum_dolor_sit{
+    font-family: var(--font4);
+font-weight: 700;
+font-size: 16px;
+line-height: 167%;
+color: var(--af-white);
+margin-top: 16px;
+}
+.sed_up_perspiciatis{
+    font-family: var(--font4);
+font-weight: 700;
+font-size: 16px;
+line-height: 167%;
+color: var(--af-white);
+margin-top: 16px;
+width: 100%;
+max-width: 702px;
+}
+.omadsizlik{
+    font-family: var(--font4);
+font-weight: 700;
+font-size: 16px;
+line-height: 167%;
+color: var(--af-gold);
+
+}
+.dumblle_malumotchaux p{
+    display: flex;
+    gap: 10px;
+}
+@media(max-width:1110px){
+    .dumblle_uz_wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .gantel_kotAROLMAYDIGAN{
+        width: 100%;
+    }
+}

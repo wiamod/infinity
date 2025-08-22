@@ -1,0 +1,75 @@
+.gridbekjon {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.you_might_also {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 16px;
+}
+
+.card_nuqta_uz {
+    flex-direction: column;
+}
+
+.sizgaham_wrapper {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.narx_xoja {
+    font-family: "Oswald", sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-dark-grey);
+    display: flex;
+    margin-top: 8px;
+}
+
+.pdp_Product {
+    font-family: "Oswald", sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+@media(max-width:1415px) {
+    .gridbekjon {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+
+@media(max-width:1074px) {
+    .gridbekjon {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width:735px) {
+    .gridbekjon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .you_might_also{
+        text-align: center;
+
+    }
+}

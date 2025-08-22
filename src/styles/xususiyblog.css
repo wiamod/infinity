@@ -1,0 +1,54 @@
+.xususiyblog__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 111px;
+}
+
+.spancha_brat1 {
+    font-family: "Oswald", sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.kunda_birnarsa {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.sort_Mashqlari_shugullan {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: #767676;
+    margin-bottom: 40px;
+    margin-top: 24px;
+}
+
+.spancha_brat2 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    border-bottom: 2px solid black;
+}
+@media(max-width:950px){
+    .xususiyblog__wrapper{
+        flex-direction: column-reverse;
+    }
+    .sumkabratanchauz1{
+        width: 100%;
+    }
+}

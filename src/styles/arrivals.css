@@ -1,0 +1,42 @@
+.Arrivals {
+    background-image: url("C:\Users\user\Desktop\againfaster\src\images\gantel_bratcha.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.New_arrivals {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 143%;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--af-white);
+    margin-bottom: 24px;
+}
+
+.shop_qilasanmi_brat {
+    border: 1px solid var(--af-white);
+    width: 236px;
+    height: 58px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-white);
+    background-color: transparent;
+}
+
+.arrivals__wrapper {
+    padding: 282px 0 251px;
+}
+
+.shop_qilasanmi_brat {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+
+}

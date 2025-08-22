@@ -1,0 +1,69 @@
+.img_pdp_10{
+    width: 100%;
+    max-width: 720px;
+}
+.h1_pdp_10{
+    font-family: "Open Sans", sans-serif;
+font-weight: 400;
+font-size: 28px;
+line-height: 130%;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+color: var(--af-white);
+}
+.p_pdp_10{
+    font-family: "Open Sans", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 167%;
+color: var(--af-white);
+margin-top: 34px;
+margin-bottom: 80px;
+width: 100%;
+max-width: 600px;
+}
+.yarim_gantel_pdp{
+    background: var(--af-black);
+}
+.yarim_pdp__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top:147px ;
+    padding-bottom: 100px;
+    gap: 40px;
+}
+.s_pdp_10{
+    font-family: "Open Sans", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 167%;
+color: var(--af-white);
+}
+@media(max-width:1200px){
+    .yarim_pdp__wrapper{
+        flex-direction: column;
+    }
+}
+@media(max-width:476px){
+    .h1_pdp_10{
+        font-size: 15px;
+    }
+    .p_pdp_10{
+        font-size: 10px;
+    }
+    .s_pdp_10{
+        font-size: 10px;
+    }
+}
+@media(max-width:335px){
+    .h1_pdp_10{
+        font-size: 20px;
+    }
+    .p_pdp_10{
+        font-size: 13px;
+    }
+    .s_pdp_10{
+        font-size: 12px;
+    }
+}

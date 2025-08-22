@@ -1,0 +1,37 @@
+.Perfect_for {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 143%;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--af-white);
+}
+.otirib_gantel_qil{
+    max-width: 680px;
+    width: 100%;
+}
+.pdp_nuqta_uz__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 123px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+.ochiq_va_yopiqmashq{
+    background-color: black;
+}
+@media(max-width:1110px){
+    .pdp_nuqta_uz__wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+}
+@media(max-width:450px){
+    .Perfect_for{
+        font-size: 30px;
+    }
+}

@@ -1,0 +1,185 @@
+.homeHero {
+    background-image: url("../images//AF_Hero-full\ \(3\).png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 620px 0 40px;
+
+}
+
+.homeHero h1 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 130%;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--af-white);
+}
+
+.homeHero p {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-white);
+    margin: 24px 0 40px;
+    margin-top: 16px;
+    width: 100%;
+}
+
+.homeHero button {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-white);
+    background-color: transparent;
+    border: 1px solid var(--af-white);
+    width: 236px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.oragich img {
+    cursor: pointer;
+}
+
+.newslatter .oragich {
+    width: 30%;
+    background: var(--af-white);
+    height: 480px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    padding: 134px 40px;
+
+}
+
+.oragich h2 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 168%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--af-black);
+}
+
+.oragich h4 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: #767676;
+}
+
+.oragich input {
+    width: 381px;
+    height: 31px;
+    border: none;
+    margin-top: 10px;
+}
+
+.newslatter_close {
+    display: none;
+}
+
+.oragich .sign_UP {
+    background: var(--af-black);
+    width: 381px;
+    height: 43px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-white);
+}
+
+.newslatter {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.441);
+
+    z-index: 100;
+
+
+    transition: 500ms;
+    transform: scale(0);
+    
+}
+
+.show_newslatter {
+    transition: 500ms;
+    transform: scale(1);
+}
+
+.newslatter .homeherobir_img1 {
+    position: relative;
+    z-index: 2;
+}
+
+.homehero_content {
+    width: 45%;
+}
+
+.h4 {
+    width: 50%;
+    background: rgba(255, 255, 255, 0.523);
+    height: 149px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    transition: 500ms;
+    transform: scale(0);
+    display: none;
+}
+
+.show_h4 {
+    transition: 500ms;
+    transform: scale(1);
+}
+
+.X_bek {
+    margin-bottom: 90px;
+    cursor: pointer;
+}
+
+
+
+.arrow_white{
+    color: white;
+}
+
+.homehero_xbek{
+    margin-left: 350px;
+    margin-top: -100px;
+    margin-bottom: 100px;
+}
+@media(max-width:750px){
+  .newslatter{
+    display: none;
+  }
+}
+@media(max-width:410px) {
+    .homeHero h1 {
+    font-size: 39px;
+    
+    }
+}

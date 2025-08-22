@@ -1,0 +1,209 @@
+.pdp_bilmaslik {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13px;
+
+}
+
+.pdpolti_btn1 {
+    width: 214px;
+    height: 43px;
+    background: var(--af-black);
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-white);
+}
+
+.pdpolti_btn2 {
+    border: 1px solid var(--af-black);
+    width: 214px;
+    height: 43px;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-black);
+    margin-top: 8px;
+    background-color: transparent;
+}
+
+.pdpolti_reviews_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+.pdpolti_reviews {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 97px;
+    margin-bottom: 40px;
+
+}
+
+.pdpolti_h2 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-black);
+    margin-bottom: 63px;
+}
+
+.pdpolti_account_1_ora {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.pdpolti_coount_1 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 167%;
+    color: var(--af-black);
+}
+
+.orjinbekk {
+    display: flex;
+    gap: 70px;
+
+}
+
+.pdpolti_account_h2 {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-black);
+}
+
+.pdpolti_acconunt_1p {
+    font-family: "Open Sans", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 167%;
+color: var(--af-black);
+width: 100%;
+}
+.pdpolti_past{
+    display: flex;
+    gap: 550px;
+    margin-top: 24px;
+}
+.pdpolti_account_1{
+    border: 1px solid var(--af-light-grey);
+    padding-top: 25px;
+    padding-bottom: 24px;
+    border-left: none;
+    border-right: none;
+
+
+}
+.pdpolti__wrapper{
+    padding: 80px 259px;
+}
+.pdpolti_h9{
+    display: none;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 28px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-black);
+}
+@media(max-width:1396px){
+    .pdpolti_past{
+        gap: 450px;
+    }
+    .pdpolti__wrapper{
+        padding: 65px 230px;
+    }
+}
+@media(max-width:1230px){
+    .pdpolti_past{
+        gap: 350px;
+    }
+    .pdpolti_account_h2{
+        font-size: 10px;
+    }
+    .pdpolti_h2{
+        font-size: 17px;
+    }
+    .pdpolti_acconunt_1p{
+        font-size: 13px;
+    }
+}
+@media(max-width:1138px){
+    .pdpolti_past{
+        gap: 250px;
+    }
+    .pdpolti__wrapper{
+        padding: 70px 150px;
+    }
+}
+@media(max-width:880px){
+    .pdpolti__wrapper{
+        padding: 60px 30px;
+    }
+    .pdpolti_reviews{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .pdpolti_h2{
+        display: none;
+    }
+    .pdpolti_h9{
+        display: block;
+    }
+    .pdpolti_h9{
+        font-size: 15px;
+    }
+}
+@media(max-width:637px){
+    .orjinbekk{
+        display: flex;
+        align-items: start;
+        justify-content: center;
+        flex-direction: column;
+
+    }
+    .pdpolti_past{
+        gap: 100px;
+    }
+}
+@media(max-width:488px){
+    .pdpolti_past{
+        gap: 40px;
+    }
+    .orjinbekk{
+        gap: 20px;
+    }
+    .pdpolti_pasttag{
+        font-size: 14px;
+    }
+    .pdpolti_coount_1{
+        font-size: 13px;
+    }
+    .pdpolti__wrapper{
+        padding: 50px 5px;
+    }
+}

@@ -1,0 +1,71 @@
+.blogikki__wrapper {
+    padding-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.blogikki_p {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-gold);
+    margin-top: 16px;
+}
+
+.blogikki_h2 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 168%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 24px;
+    margin-top: 8px;
+}
+
+.blohikki_span {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    border-bottom: 1px solid black;
+}
+.geid{
+    padding-bottom: 40px;
+}
+.blog_grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+@media(max-width:1417px){
+    .blog_grid{
+     
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .blogikki__wrapper{
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+@media(max-width:917px){
+    .blog_grid{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+}
+@media(max-width:458px){
+    .blogikki_opa{
+        max-width: 343px;
+        width: 100%;
+    }
+}

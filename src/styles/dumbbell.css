@@ -1,0 +1,246 @@
+.pdp_gantel {
+    margin-right: 120px;
+}
+
+.dumbell {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 8px;
+}
+
+.pdp_starcha {
+    margin-bottom: 9px;
+}
+
+.birgacha {
+    margin-bottom: 24px;
+}
+
+.course {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-black);
+    margin-bottom: 8px;
+}
+
+.dumbbell_content {
+    display: flex;
+    align-items: flex-start;
+
+    flex-direction: column;
+}
+
+span {
+    font-family: var(--font-family);
+    font-weight: 300;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-black);
+}
+
+.drumbell__wrapeer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.again_dumbbell {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-black);
+    margin-bottom: 16px;
+}
+
+.sport_baloni_uz{
+    width: 98px;
+}
+.iki_div_orasi{
+    display: flex;
+}
+.topchalar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.Frequentl{
+    width: 442px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+}
+.product_name{
+    font-family: "Open Sans", sans-serif;
+font-weight: 400;
+font-size: 14px;
+line-height: 167%;
+color: var(--af-black);
+
+}
+.add_to_card{
+    font-family: "Open Sans", sans-serif;
+font-weight: 300;
+font-size: 14px;
+line-height: 167%;
+text-decoration: underline;
+text-decoration-skip-ink: none;
+color: var(--af-black);
+}
+.Frequently {
+    font-family: "Open Sans", sans-serif;
+font-weight: 600;
+font-size: 16px;
+line-height: 167%;
+color: var(--af-black);
+
+}
+
+.pdp_lbslar {
+    width: 460px;
+    height: 244px;
+    overflow-y: scroll;
+    margin-top: 16px;
+    cursor: pointer;
+}
+
+.pdp_lbslar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 16px;
+}
+
+.available {
+    font-family: var(--font3);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: #979797;
+    margin-bottom: 24px;
+}
+
+.carga_qosh {
+    width: 442px;
+    height: 43px;
+    background: var(--af-black);
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--af-white);
+    margin-bottom: 24px;
+    width: 400px;
+}
+
+.pdp_card {
+    width: 142px;
+    height: 55px;
+    border: 1px solid rgba(0, 0, 0, 0.22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 8px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    text-align: center;
+    color: var(--af-black);
+}
+
+.addbordercha{
+    border:3px solid black;
+
+}
+
+
+@media(max-width:1317px){
+    .dumbbell_content{
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+    }
+    .drumbell__wrapeer{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .dumbbell_content{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+    .again_dumbbell{
+        text-align: center;
+    }
+}
+@media(max-width:620px){
+    .pdp_gantel{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+   
+}
+@media(max-width:480px){
+    .carga_qosh{
+        width: 400px;
+    }
+    .pdp_lbslar{
+      width: 320px;
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+    }
+    .again_dumbbell{
+        width: 100%;
+        max-width: 350px;
+    }
+    .carga_qosh{
+        width: 320px;
+    }
+    .Frequentl{
+    width: 320px;
+    }
+    .product_name{
+        font-size: 13px;
+    }
+    .product_name{
+        font-size: 10px;
+    }
+    .dumbbell_content{
+
+        width: 320px;
+    }
+    
+}
+@media(max-width:340px){
+    .pdp_lbslar{
+     width: 300px;
+    }
+    .carga_qosh{
+        width: 280px;
+    }
+    .Frequentl{
+        width: 300px;
+        font-size: 20px;
+    }
+    .dumbbell_content{
+        width: 280px;
+    }
+    .pdp_gantel{
+        margin: 0;
+    }
+}

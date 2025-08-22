@@ -1,0 +1,113 @@
+.artikalolti_spa {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.artikalolti_mezza {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.artikalolti_h1 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 168%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 142px;
+    margin-bottom: 40px;
+}
+
+.artikalolti_h2 {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 168%;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    margin-bottom: 24px;
+}
+
+.artikalolti_p {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 12px;
+    line-height: 168%;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--af-gold);
+    margin-bottom: 8px;
+}
+
+.artikalolti_police {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--af-black);
+    border-bottom: 2px solid black;
+    width: 77px;
+   margin-bottom: 16px;
+}
+
+.artikalolti_grid {
+    flex-direction: column;
+}
+
+.artikalolti_cardchalar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.artikalolti_wrapper {
+    padding-bottom: 120px;
+}
+.artikalolti_img4{
+    margin-top: 16px;
+}
+@media(max-width:1386px){
+    .artikalolti_cardchalar{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .artikalolti_wrapper{
+        padding-top: 80px;
+    }
+}
+@media(max-width:990px){
+    .artikalolti_cardchalar{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    .artikalolti_wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+}
+@media(max-width:465px){
+    .artikalolti_img4{
+        width: 100%;
+        max-width: 343px;
+    }
+}

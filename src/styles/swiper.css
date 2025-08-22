@@ -1,0 +1,45 @@
+.swiper__wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   
+}
+
+.swiper{
+    padding: 90px 40px 120px;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    cursor: pointer;
+    width: 100%;
+}
+.cardcha{
+    display: flex;
+}
+
+
+
+@media (max-width:1270px){
+
+.swiper__wrapper {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+}
+
+
+
+
+@media (max-width:735px){
+
+.swiper__wrapper {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+}

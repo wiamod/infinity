@@ -1,0 +1,63 @@
+.comfort{
+    background-image: url("C:\Users\user\Desktop\againfaster\src\images\qoldaturaolish.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 120px;
+    width: 100%;
+    padding: 203px 0 80px;
+}
+.maxsus{
+    
+    width: 490px;
+}
+.comfortt{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 40px;
+line-height: 143%;
+letter-spacing: 0.18em;
+text-transform: uppercase;
+color: var(--af-white);
+}
+.qisqacha{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 14px;
+line-height: 167%;
+color: var(--af-white);
+margin-top: 24px;
+margin-bottom: 40px;
+}
+.otkazil{
+    border: 1px solid var(--af-white);
+    width: 236px;
+    height: 58px;
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 12px;
+letter-spacing: 0.17em;
+text-transform: uppercase;
+color: var(--af-white);
+background-color: transparent;
+}
+.maxsus1{
+    display: none;
+}
+@media(max-width:550px){
+.maxsus .qisqacha{
+    width: 150px;
+}
+
+.maxsus1{
+    display: block;
+
+}
+.maxsus{
+    display: none;
+}
+.maxsus .comfortt{
+    font-size: 25px;
+    width: 250px;
+}
+}

@@ -1,0 +1,42 @@
+.artikal_p{
+    display: flex;
+    align-items: center;
+    
+}
+.artikalbir__wrapper{
+    padding-top: 40px;
+    padding-bottom: 18px;
+    
+}
+.artikalbir_a{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 167%;
+    color: var(--af-black);
+   
+}
+.artikal_p{
+    margin-bottom: 40px;
+}
+.artikalbir_h1{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 24px;
+line-height: 130%;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+text-align: center;
+color: var(--af-black);
+margin-bottom: 40px;
+}
+.artikalimg_1{
+    max-width: 1540px;
+    width: 100%;
+    
+}
+@media(max-width:500px){
+    .artikalbir_h1{
+        font-size: 15px;
+    }
+}

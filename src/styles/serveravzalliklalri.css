@@ -1,0 +1,41 @@
+.soz{
+    font-family: "Oswald", sans-serif;
+font-weight: 300;
+font-size: 12px;
+line-height: 168%;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+color: var(--af-dark-grey);
+margin-top: 16px;
+margin-bottom: 16px;
+}
+.sozcha__malumot{
+    font-family: "Open Sans", sans-serif;
+font-weight: 300;
+font-size: 14px;
+line-height: 167%;
+color: var(--af-dark-grey);
+
+
+}
+.avzallik__content{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 16px;
+}
+.savzaliklari__wrapper{
+    margin-top:120px;
+    margin-bottom: 120px;
+}
+@media(max-width:768px){
+    .avzallik__content{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width:450px){
+    .avzallik__content{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+}
